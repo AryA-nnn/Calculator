@@ -1,19 +1,19 @@
 import java.util.Scanner;
 
 public class Calculator {
-    public static double Add( double num1, double num2){
+    public static double addition( double num1, double num2){
         return num1 + num2;
     }
-    public static double Sub(double num1, double num2){
+    public static double subtraction(double num1, double num2){
         return num1 - num2;
     }
-    public static double Mul(double num1, double num2){
+    public static double multiplication(double num1, double num2){
         return num1 * num2;
     }
-    public static double  Div(double num1, double num2){
+    public static double  division(double num1, double num2){
         return num1 / num2;
     }
-    public static void Exit(){
+    public static void printExitMessage(){
         System.out.println("Thank You For Playing");
     }
     public static void main(String[] args) {
@@ -32,24 +32,24 @@ public class Calculator {
         double num2 = sc.nextDouble();
         
         if(option == 1){
-            System.out.println("Solution : " + Add(num1,num2));
+            System.out.println("Solution : " + addition(num1,num2));
         }
         else if ( option == 2 ){
-             System.out.println("Solution : " + Sub(num1,num2));
+             System.out.println("Solution : " + subtraction(num1,num2));
         }
         else if (option==3){
-             System.out.println("Solution : " + Mul(num1,num2));
+             System.out.println("Solution : " + multiplication(num1,num2));
         }
         else if(option==4){
             if (num2!=0){
-                System.out.println("Solution : " + Div(num1,num2));
+                System.out.println("Solution : " + division(num1,num2));
             }
             else{
                 System.out.println("The Denominator cannot be zero");
             }    
         }
         else if(option==5){
-            Exit();
+            printExitMessage();
         }
         else{
             System.out.println("Select the correct option");
