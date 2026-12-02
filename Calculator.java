@@ -22,16 +22,16 @@ public class Calculator {
     }
 
     public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
         int option = 1;
         while (option != 5) {
-            Scanner sc = new Scanner(System.in);
             System.out.println("*****Calculator*****");
             System.out.println("*****1.Addition*****");
             System.out.println("*****2.Subtraction*****");
             System.out.println("*****3.Multiplication*****");
             System.out.println("*****4.Division*****");
             System.out.println("*****5.Exit*****");
-            System.out.println("Enter the number of the arithematic operation you want to perform : ");
+            System.out.println("Enter the number of the operation you want to perform : ");
             option = sc.nextInt();
             if (1 <= option && option <= 4) {
                 System.out.println("Enter the first number : ");
@@ -52,7 +52,7 @@ public class Calculator {
                     }
                 }
             } 
-            else if(option > 5 || option == 0){
+            else if(option >= 5 || option <= 0){
                 System.out.println("Select the correct option");
             }
         }
